@@ -93,3 +93,7 @@ pyusb because macOS will not let pyusb detach the HID driver.
 
 - **CRC**: CRC-8, poly `0x39`, init `0x42`, no reflection. It is computed over bytes 1–62 and
   stored in byte 63. The same CRC gives the command checksums (`8E`, `96`, `9E`).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
